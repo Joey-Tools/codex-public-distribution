@@ -32,8 +32,8 @@
       "repository": "Joey-Tools/codex-review-workflows",
       "repository_id": 1242511842,
       "ref": "master",
-      "sha": "53f69d43e4df882926286d617badcad7fd88fa41",
-      "tree": "1d0ddc6c6acf13ada7081bef35d3a11d66ca262a",
+      "sha": "5e6dc60a9920cf927e45406f801ff9d6966532fc",
+      "tree": "73f2d4913ecab2a906ce48c1e1445e59405c945a",
       "workflow": {
         "id": 278891931,
         "path": ".github/workflows/ci.yml",
